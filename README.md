@@ -44,10 +44,10 @@ This project demonstrates the usage of the `select_dtypes()` method in the Panda
 
 # ✅ Conclusion
 
-This assignment improves understanding of DataFrame data types and demonstrates how Pandas can be used for efficient data filtering and preprocessing.
+This assignment demonstrates how Pandas can be used to filter DataFrame columns based on data types using the `select_dtypes()` method.
 
 ---
 
 # 👨‍💻 Author
 
-AIISHKARANA Andhra Internship – Day 4 Assignment
+BHARANI
